@@ -1,0 +1,30 @@
+{
+  "name": "church-social-app",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Church Social App — AI agent that answers questions and takes actions on church life: events, prayer requests, ministries and giving.",
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "agent": "tsx src/cli.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "^4.0.43",
+    "ai": "^7.0.69",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.18.13",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  }
+}
